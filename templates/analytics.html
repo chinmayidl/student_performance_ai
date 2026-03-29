@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>Analytics</h2>
+</div>
+
+<div class="main">
+
+<div class="card">
+<canvas id="chart"></canvas>
+</div>
+
+</div>
+
+<script>
+
+new Chart(document.getElementById("chart"),{
+
+type:"bar",
+
+data:{
+labels:["Pass","Fail"],
+datasets:[{
+data:[{{pass_count}},{{fail_count}}],
+backgroundColor:["green","red"]
+}]
+}
+
+})
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Prediction</h2>
+
+<a href="/dashboard">Dashboard</a>
+
+</div>
+
+<div class="main">
+
+<div class="card">
+
+<form method="POST" action="/predict">
+
+<input name="study_hours" placeholder="Study Hours">
+<input name="attendance" placeholder="Attendance">
+<input name="internal_marks" placeholder="Internal Marks">
+<input name="assignment" placeholder="Assignment">
+<input name="previous_score" placeholder="Previous Score">
+<input name="quiz_marks" placeholder="Quiz Marks">
+<input name="practical_marks" placeholder="Practical Marks">
+<input name="sleep_hours" placeholder="Sleep Hours">
+<input name="stress" placeholder="Stress">
+<input name="motivation" placeholder="Motivation">
+<input name="health" placeholder="Health">
+
+<button>Predict</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

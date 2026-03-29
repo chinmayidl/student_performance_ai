@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>AI Dashboard</h2>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/prediction">Prediction</a>
+<a href="/history">History</a>
+<a href="/analytics">Analytics</a>
+<a href="/risk">Risk Students</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="card-container">
+
+<div class="card">
+<h3>Total Students</h3>
+<h2>{{total}}</h2>
+</div>
+
+<div class="card">
+<h3>Pass</h3>
+<h2>{{pass_count}}</h2>
+</div>
+
+<div class="card">
+<h3>Fail</h3>
+<h2>{{fail_count}}</h2>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
